@@ -11,10 +11,10 @@ export type PropsBM = {pasta: string; fontes: {normal: string; media: string; fo
 export const CORES_BM = {
   fundo: '#F6F6F6',
   anel: '#01CB37',
-  caixa: '#01D343',
-  botao: '#009734',
-  tituloEscuro: '#0A9743',
-  tituloVivo: '#08CF4E',
+  caixa: '#009734', // verde mais fechado: texto branco legível (o #01D343 do feed tinha pouco contraste)
+  botao: '#0B5E2A',
+  tituloEscuro: '#0B5E2A',
+  tituloVivo: '#00A13A',
 };
 
 const useFonte = (pasta: string, f: PropsBM['fontes']) => {
@@ -50,7 +50,7 @@ const Lateral: React.FC<{lado: 'esq' | 'dir'}> = ({lado}) => {
     <>
       <div
         style={{
-          position: 'absolute', top: 600, height: 300, width: 60,
+          position: 'absolute', top: 470, height: 300, width: 60,
           [lado === 'esq' ? 'left' : 'right']: 30,
           border: `3px solid ${CORES_BM.anel}`,
           [lado === 'esq' ? 'borderRight' : 'borderLeft']: 'none',
@@ -59,14 +59,14 @@ const Lateral: React.FC<{lado: 'esq' | 'dir'}> = ({lado}) => {
         } as React.CSSProperties}
       />
       {[0, 1, 2, 3].map((k) => (
-        <div key={k} style={{position: 'absolute', left: x - 7, top: 470 + k * 30, width: 14, height: 14, borderRadius: 3, background: CORES_BM.anel}} />
+        <div key={k} style={{position: 'absolute', left: x - 7, top: 360 + k * 30, width: 14, height: 14, borderRadius: 3, background: CORES_BM.anel}} />
       ))}
     </>
   );
 };
 
 const Titulo: React.FC<{t: string; capa: boolean}> = ({t, capa}) => (
-  <div style={{fontFamily: 'BM', fontWeight: 800, fontSize: capa ? 66 : 58, lineHeight: 1.08, letterSpacing: '-0.01em', textAlign: 'center', maxWidth: 800, textWrap: 'balance'} as React.CSSProperties}>
+  <div style={{fontFamily: 'BM', fontWeight: 800, fontSize: capa ? 84 : 76, lineHeight: 1.04, letterSpacing: '-0.01em', textAlign: 'center', maxWidth: 880, textWrap: 'balance'} as React.CSSProperties}>
     {t.split('*').map((s, k) => (
       <span key={k} style={{color: k % 2 ? CORES_BM.tituloVivo : CORES_BM.tituloEscuro}}>{s}</span>
     ))}
@@ -78,7 +78,7 @@ export const CarrosselBM: React.FC<PropsBM> = ({pasta, fontes, laminas}) => {
   const i = useCurrentFrame();
   const l = laminas[i];
   const capa = i === 0;
-  const cx = 540, cy = 320, rFoto = 420, rAnel = 505;
+  const cx = 540, cy = 250, rFoto = 360, rAnel = 430;
   return (
     <AbsoluteFill style={{background: CORES_BM.fundo, overflow: 'hidden'}}>
       {/* pontilhado sutil do fundo */}
@@ -91,17 +91,16 @@ export const CarrosselBM: React.FC<PropsBM> = ({pasta, fontes, laminas}) => {
       <div style={{position: 'absolute', left: cx - rFoto, top: cy - rFoto, width: rFoto * 2, height: rFoto * 2, borderRadius: '50%', overflow: 'hidden', background: '#DDE'}}>
         <Img src={staticFile(`${pasta}/${l.imagem}`)} style={{width: '100%', height: '100%', objectFit: 'cover', objectPosition: l.foco ?? 'center'}} />
       </div>
-      <Logo cor="#FFFFFF" y={cy + rFoto + 10} />
       {/* textos */}
-      <div style={{position: 'absolute', left: 90, right: 90, top: cy + rAnel + 34, bottom: 40, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 22}}>
+      <div style={{position: 'absolute', left: 60, right: 60, top: cy + rAnel + 36, bottom: 40, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 26}}>
         <Titulo t={l.titulo} capa={capa} />
         {l.texto && (
-          <div style={{background: CORES_BM.caixa, color: '#FFFFFF', borderRadius: 22, padding: '20px 34px', width: '100%', boxSizing: 'border-box', fontFamily: 'BM', fontWeight: 500, fontSize: 29, lineHeight: 1.35, textAlign: 'center', textWrap: 'pretty'} as React.CSSProperties}>
+          <div style={{background: CORES_BM.caixa, color: '#FFFFFF', borderRadius: 22, padding: '22px 36px', width: '100%', boxSizing: 'border-box', fontFamily: 'BM', fontWeight: 600, fontSize: 38, lineHeight: 1.3, textAlign: 'center', textWrap: 'pretty'} as React.CSSProperties}>
             {l.texto}
           </div>
         )}
         {l.chamada && (
-          <div style={{background: CORES_BM.botao, color: '#FFFFFF', borderRadius: 16, padding: '12px 30px', fontFamily: 'BM', fontWeight: 600, fontSize: 23, lineHeight: 1.3, textAlign: 'center', maxWidth: 620}}>
+          <div style={{background: CORES_BM.botao, color: '#FFFFFF', borderRadius: 16, padding: '14px 34px', fontFamily: 'BM', fontWeight: 700, fontSize: 32, lineHeight: 1.25, textAlign: 'center', maxWidth: 900}}>
             {l.chamada}
           </div>
         )}

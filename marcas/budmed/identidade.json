@@ -1,7 +1,17 @@
 {
-  "nome": "BUDMED",
-  "perfil": "@budmedoficial",
+  "nome": "(marca nova a definir · estilo verde)",
   "composicao": "CarrosselBM",
-  "cores": {"fundo": "#F6F6F6", "anel": "#01CB37", "caixa": "#01D343", "botao": "#009734", "titulo_escuro": "#0A9743", "titulo_vivo": "#08CF4E"},
-  "fontes": {"normal": "montserrat-500.woff2", "media": "montserrat-600.woff2", "forte": "montserrat-800.woff2"}
+  "cores": {
+    "fundo": "#F6F6F6",
+    "anel": "#01CB37",
+    "caixa": "#009734",
+    "botao": "#0B5E2A",
+    "titulo_escuro": "#0B5E2A",
+    "titulo_vivo": "#00A13A"
+  },
+  "fontes": {
+    "normal": "montserrat-500.woff2",
+    "media": "montserrat-600.woff2",
+    "forte": "montserrat-800.woff2"
+  }
 }

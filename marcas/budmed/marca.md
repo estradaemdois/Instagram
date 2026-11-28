@@ -1,4 +1,6 @@
-# Kit da marca · BudMed (@budmedoficial)
+# Kit de estilo · "estilo verde" (marca nova a definir)
+
+> ⚠️ **29/11/2026: a marca BudMed NÃO será usada.** Fica só o ESTILO visual. Nada de logo, nome ou @ do BudMed nas artes nem nas legendas. O nome e a conta da marca nova ainda vão ser definidos pela responsável.
 
 > Criado em 28/11/2026. Fase atual: **manter a paleta que o perfil já usa** e publicar conteúdo de saúde, plantas medicinais e cannabis medicinal. Mais para frente haverá uma **transição de tema** (a definir com a responsável).
 > Perfil: "BudMed | Healthtech Canábica" · 40 mil seguidores · 246 posts · linktr.ee/budmed. Destaques: Bud News, Bud Mídias, Bud-commerce, BudAcademy.
@@ -21,13 +23,13 @@ Chamadas permitidas: salvar, compartilhar, comentar, "converse com seu médico".
 |---|---|
 | Fundo | Cinza-claro `#F6F6F6` com pontilhado bem sutil |
 | Anel em volta da foto | Verde-vivo `#01CB37` |
-| Caixa de texto | Verde `#01D343`, cantos arredondados, texto branco |
-| Botão de chamada | Verde-escuro `#009734`, texto branco |
-| Título (parte 1) | Verde-escuro `#0A9743` |
-| Título (destaque) | Verde-vivo `#08CF4E` |
-| Títulos | Montserrat ExtraBold (800), centralizado |
+| Caixa de texto | Verde `#009734` (mais fechado que o `#01D343` do feed, para o texto branco ficar legível), cantos arredondados, texto branco 38 px |
+| Botão de chamada | Verde-escuro `#0B5E2A`, texto branco 32 px |
+| Título (parte 1) | Verde-escuro `#0B5E2A` |
+| Título (destaque) | Verde `#00A13A` (o `#08CF4E` do feed ficava ilegível no fundo claro) |
+| Títulos | Montserrat ExtraBold (800), centralizado, 76–84 px |
 | Textos | Montserrat 500 (caixa) e 600 (botão) |
-| Logo | Gota com a folha + "BUDMED", branco, na base do anel (recriado em SVG; trocar pelo arquivo oficial quando a responsável enviar) |
+| Logo | **nenhum** (BudMed retirado em 29/11/2026) |
 
 **Layout padrão:** foto em círculo grande no alto, dentro de um anel verde que vaza pelas laterais; detalhes laterais (pontinhos verdes + linha fina com canto arredondado); título em duas cores de verde; caixa verde com 2–3 linhas; botão verde-escuro com a chamada ("Salve este conteúdo e compartilhe…", "Leia a descrição…").
 Os Reels do perfil usam ilustração 3D clara com título em verde por cima.
