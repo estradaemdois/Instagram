@@ -114,3 +114,4 @@ Radar (tendências) · Sonda (dores/objeções) · Mestre (apometria/base do Pau
 - 28/11 17h30: carrossel da magia VERSÃO FINAL (capa nova, lâmina 3 Grok com obsessor, lâmina 4 vídeo da mulher renovando, lâmina 5 cozinha, lâmina 6 Grok equipe B) — 28/11 às 18h · pedido ff8f429c-9f92-40db-abcf-bdcba7f041e4. EXCLUIR o fb215eba… (versão anterior).
 - 28/11 17h37: pedido ff8f429c foi cancelado pela responsável; carrossel final da magia reenviado — 28/11 às 18h · pedido 1ff0a163-eae1-4d07-8efa-d6524d5e54c9.
 - 28/11 17h52: 4 stories da magia reenviados — 17h55 (64102c86…), 18h30 (f4b9a8ad…), 20h (a095467e…), 21h30 (6badfac3…). Os stories anteriores de 28/11 (18h10/18h30/20h/21h30) devem ser excluídos se ainda existirem.
+- 28/11 17h56: stories da magia REFEITOS com as imagens novas (stories/v2) — 18h05 (88ef4919…), 18h30 (80ca2e86…), 20h (871c6e9e…), 21h30 (c724bcf9…). EXCLUIR os de 17h52 com imagens antigas: 64102c86, f4b9a8ad, a095467e, 6badfac3.
