@@ -71,3 +71,6 @@ Os agentes leem este arquivo antes de criar.
 - 28/11/2026: Imagine Art (plano gratuito) só gera imagem. Para cenas energéticas sutis, o modelo Grok ficou aprovado (duplo etérico da inveja); o ImagineArt 2.0 gerou corpo nu/estranho — não usar.
 - 28/11/2026: Imagine Art/Grok — gerar UMA imagem por vez (não gastar crédito com duas) e SEMPRE mostrar o prompt para a responsável aprovar antes de gerar.
 - 28/11/2026: Gemini — quando a conversa já tem um vídeo, ele ESTENDE o vídeo anterior em vez de criar um novo (e herda os erros, ex.: chakras a mais). Para refazer algo, abrir conversa NOVA e anexar só a referência certa. Chakras: sempre 7, como em referencias-gemini/ref-chakras-corretos.jpg (inveja).
+- 28/11/2026: NUNCA reenviar ao estúdio publicação ou story que já foi aprovado — só subir o que falta agendar.
+- 28/11/2026: Stories usam as MESMAS imagens do carrossel, mostradas inteiras (sem zoom/corte), redimensionadas para 9:16 com fundo desfocado. Sem textos "na visão energética e espiritual".
+- 28/11/2026: Espaçar os stories: não colocar todos no mesmo dia (ex.: hoje, amanhã, amanhã à noite, depois de amanhã).
