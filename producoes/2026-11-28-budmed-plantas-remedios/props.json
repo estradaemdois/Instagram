@@ -11,13 +11,13 @@
       "imagem": "salgueiro.jpg",
       "foco": "center 30%",
       "titulo": "A aspirina *veio da casca do salgueiro*",
-      "texto": "Povos antigos usavam essa casca contra dor e febre. Dela nasceu o ácido acetilsalicílico, em 1897."
+      "texto": "Povos antigos usavam essa casca contra dor e febre. Ela inspirou o ácido acetilsalicílico, criado em 1897."
     },
     {
       "imagem": "dedaleira2.jpg",
       "foco": "center 40%",
       "titulo": "Uma flor *que ajuda o coração*",
-      "texto": "Da dedaleira vem a digoxina, usada até hoje para tratar o coração."
+      "texto": "De uma espécie de dedaleira vem a digoxina, usada até hoje para tratar o coração."
     },
     {
       "imagem": "artemisia.jpg",
@@ -33,7 +33,7 @@
       "imagem": "lab.jpg",
       "foco": "35% center",
       "titulo": "A ciência *continua aprendendo com as plantas*",
-      "texto": "Pelo menos 1 em cada 4 remédios modernos vem, direta ou indiretamente, das plantas.",
+      "texto": "Estima-se que 1 em cada 4 remédios modernos venha, direta ou indiretamente, das plantas.",
       "chamada": "Salve e compartilhe"
     }
   ],

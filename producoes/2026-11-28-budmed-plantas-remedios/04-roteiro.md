@@ -2,11 +2,11 @@
 Marca: nova, a definir (estilo verde; sem BudMed desde 29/11) · 4:5 · 6 lâminas · modelo `CarrosselBM` · prévia com fotos do Pexels (trocar pelo Kling se a responsável quiser)
 
 1. **Muitos remédios *nasceram de uma planta*** | Antes do laboratório, veio a natureza. Veja 3 exemplos. | botão: Arraste para o lado →
-2. **A aspirina *veio da casca do salgueiro*** | Povos antigos usavam essa casca contra dor e febre. Dela nasceu o ácido acetilsalicílico, em 1897.
-3. **Uma flor *que ajuda o coração*** | Da dedaleira vem a digoxina, usada até hoje para tratar o coração.
+2. **A aspirina *veio da casca do salgueiro*** | Povos antigos usavam essa casca contra dor e febre. Ela inspirou o ácido acetilsalicílico, criado em 1897.
+3. **Uma flor *que ajuda o coração*** | De uma espécie de dedaleira vem a digoxina, usada até hoje para tratar o coração.
 4. **Uma erva chinesa *que virou Prêmio Nobel*** | Da Artemisia annua veio o remédio contra a malária. A descoberta ganhou o Nobel em 2015.
 5. **Natural *não quer dizer inofensivo*** | A mesma planta que trata pode fazer mal na dose errada. Use sempre com orientação.
-6. **A ciência *continua aprendendo com as plantas*** | Pelo menos 1 em cada 4 remédios modernos vem, direta ou indiretamente, das plantas. | botão: Salve e compartilhe
+6. **A ciência *continua aprendendo com as plantas*** | Estima-se que 1 em cada 4 remédios modernos venha, direta ou indiretamente, das plantas. | botão: Salve e compartilhe
 
 ## Legenda
 Você já tomou um remédio que começou numa planta, e talvez nem saiba. 🌿
