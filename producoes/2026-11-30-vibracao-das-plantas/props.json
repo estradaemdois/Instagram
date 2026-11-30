@@ -1,0 +1,13 @@
+{
+  "pasta": "producao/2026-11-30-vibracao-das-plantas",
+  "fontes": {"normal": "montserrat-500.woff2", "media": "montserrat-600.woff2", "forte": "montserrat-800.woff2"},
+  "laminas": [
+    {"imagem": "gota2.jpg", "titulo": "As plantas *vibram e fazem sons*", "texto": "Não é misticismo. É ciência, e as descobertas são recentes.", "chamada": "Arraste para o lado →"},
+    {"imagem": "seca2.jpg", "titulo": "Planta com sede *emite estalos*", "texto": "Em 2023, cientistas gravaram sons de plantas sem água ou com o caule cortado.", "foco": "center 60%"},
+    {"imagem": "lagarta.jpg", "titulo": "Elas *sentem a mordida*", "texto": "Plantas expostas à vibração de lagartas mastigando produziram mais defesas químicas.", "foco": "45% center"},
+    {"imagem": "abelha.jpg", "titulo": "O zumbido da abelha *adoça a flor*", "texto": "Uma flor aumentou o açúcar do néctar em 3 minutos ao sentir o bater das asas.", "foco": "center 40%"},
+    {"imagem": "raizes.jpg", "titulo": "Raízes que *procuram o som da água*", "texto": "Em testes, raízes de ervilha cresceram na direção de canos com água correndo."},
+    {"imagem": "lab.jpg", "titulo": "O que *ainda não sabemos*", "texto": "Não há prova de que plantas sintam dor, nem de que “frequências” curem doenças.", "foco": "35% center"},
+    {"imagem": "broto.jpg", "titulo": "A natureza *se comunica o tempo todo*", "texto": "Quanto mais a ciência escuta as plantas, mais aprendemos a cuidar delas.", "chamada": "Salve e compartilhe"}
+  ]
+}
