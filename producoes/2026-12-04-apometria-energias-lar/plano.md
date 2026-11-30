@@ -17,3 +17,6 @@ Personagem: mulher brasileira de uns 40 anos, cabelo castanho na altura dos ombr
 4. Lâmina 4 — Vertical 4:5, photorealistic, the same woman arriving home with a bag, at the front door, shoulders dropping and tired expression as she steps into the dim living room; a faint grey-violet atmosphere in the room touches her body and her own aura dims. A small dog lies restless in the corner. Realistic, subtle, no text.
 5. Lâmina 5 — Vertical 4:5, photorealistic, the same living room at night, the woman asleep on the sofa; in the shadows near the hallway, two dense semi-translucent human-shaped spirits, ordinary looking, quiet and heavy, standing close to the densest part of the room, absorbing the grey energy. Not scary, no hoods, no red eyes, subtle, deep teal palette, no text.
 6. Lâmina 6 — Vertical 4:5, photorealistic, the same living room bright and clean in soft morning light; a calm team of spiritual healers in white and light-blue clothes, ordinary people, no hoods, stands in the room with open palms; soft violet and white light spreads through the space, dissolving the last grey haze into tiny light particles; the woman stands relaxed and serene by the window. Realistic, subtle, no text.
+
+## Comandos Gemini v2 (30/11) — conversa nova só para este carrossel
+(Capa em vídeo e lâminas 2–6 conforme a resposta no chat de 30/11; mesma mulher em todas.)
