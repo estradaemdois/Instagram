@@ -20,3 +20,6 @@ Personagem: mulher brasileira de uns 40 anos, cabelo castanho na altura dos ombr
 
 ## Comandos Gemini v2 (30/11) — conversa nova só para este carrossel
 (Capa em vídeo e lâminas 2–6 conforme a resposta no chat de 30/11; mesma mulher em todas.)
+
+### Lâmina 6 em VÍDEO (escolha da responsável, 30/11): casa escura e contaminada → iluminada e limpa
+Same house and same woman. Vertical 9:16, photorealistic cinematic video, 8 seconds, one continuous shot. It starts in the same living room, dark and heavy: dense dark grey-violet energy particles fill the air and cover the walls, the sofa and the corners, the light is dim and cold, the woman sits tired on the sofa with a dull aura. A soft beam of warm white and golden light enters through the window and slowly spreads through the room; wherever the light passes, the dark particles lift from the walls and furniture, rise and dissolve into tiny golden and light-violet sparks. The room gradually becomes bright, warm and clean, the colours come back, the air turns clear and luminous. The woman lifts her head, breathes deeply and her turquoise aura becomes bright and clear, with a slight serene smile. Slow push-in camera, deep teal palette turning into warm white and gold, highly realistic, mystical but believable, peaceful. No smoke, no creatures, no text.
