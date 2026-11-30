@@ -74,3 +74,4 @@ Os agentes leem este arquivo antes de criar.
 - 28/11/2026: NUNCA reenviar ao estúdio publicação ou story que já foi aprovado — só subir o que falta agendar.
 - 28/11/2026: Stories usam as MESMAS imagens do carrossel, mostradas inteiras (sem zoom/corte), redimensionadas para 9:16 com fundo desfocado. Sem textos "na visão energética e espiritual".
 - 28/11/2026: Espaçar os stories: não colocar todos no mesmo dia (ex.: hoje, amanhã, amanhã à noite, depois de amanhã).
+- 30/11/2026: sem 🌿 nas legendas; hashtags padrão #explorer #apometria #apometriabrasil #paulorodriguesapometria; nunca "Se quiser compartilhar, responda este story"; não escrever "hoje" nos stories.

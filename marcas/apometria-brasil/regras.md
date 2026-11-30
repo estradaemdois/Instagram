@@ -19,3 +19,9 @@ Origem de cada regra entre parênteses.
 - Linguagem acolhedora e sem julgamento sobre vícios, doenças e sofrimento.
 - Pontuação colada na palavra-chave em destaque.
 - Stories não usam figurinhas interativas (enquete, quiz, caixinha, link): tudo precisa ser publicável automaticamente pelo estúdio. Interação só por texto (responder a story / direct).
+
+## Atualizações de 30/11/2026 (responsável)
+- **Proibido** o emoji 🌿 (florzinha) em legendas e textos.
+- **Hashtags padrão:** `#explorer #apometria #apometriabrasil #paulorodriguesapometria` (#explorer é obrigatória pelo estúdio).
+- **Proibida** a frase "Se quiser compartilhar, responda este story" (e variações). Usar outra chamada.
+- Stories não dizem "hoje" (ex.: "post de hoje"), porque podem sair em outro dia.
