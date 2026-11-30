@@ -22,6 +22,6 @@ Origem de cada regra entre parênteses.
 
 ## Atualizações de 30/11/2026 (responsável)
 - **Proibido** o emoji 🌿 (florzinha) em legendas e textos.
-- **Hashtags padrão:** `#explorer #apometria #apometriabrasil #paulorodriguesapometria` (#explorer é obrigatória pelo estúdio).
+- **Hashtags padrão (decisão da responsável em 30/11, sem #explorer nesta conta):** `#apometria #apometriabrasil #paulorodriguesapometria #protecaoespiritual #limpezaenergetica`.
 - **Proibida** a frase "Se quiser compartilhar, responda este story" (e variações). Usar outra chamada.
 - Stories não dizem "hoje" (ex.: "post de hoje"), porque podem sair em outro dia.
