@@ -6,6 +6,7 @@ import {ReelFabrica, PropsReel} from './ReelFabrica';
 import {CarrosselCena, PropsCarrosselCena} from './CarrosselCena';
 import {CarrosselAB, PropsAB} from './CarrosselAB';
 import {CarrosselBM, PropsBM} from './CarrosselBM';
+import {ReelVerde, PropsRV} from './ReelVerde';
 import {StoryAB, PropsStoryAB} from './StoryAB';
 import {VideoAB, PropsVideoAB} from './VideoAB';
 import {DepoimentoAB, PropsDepo} from './DepoimentoAB';
@@ -74,6 +75,16 @@ export const Root: React.FC = () => (
     durationInFrames={1}
     defaultProps={{pasta: 'x', fontes: {normal: 'x', media: 'x', forte: 'x'}, laminas: [{imagem: 's1.jpg', titulo: 'Teste'}]} as unknown as PropsBM}
     calculateMetadata={({props}) => ({durationInFrames: Math.max(1, props.laminas.length)})}
+  />
+  <Composition
+    id="ReelVerde"
+    component={ReelVerde}
+    fps={30}
+    width={1080}
+    height={1920}
+    durationInFrames={600}
+    defaultProps={{pasta: 'x', fontes: {media: 'x', forte: 'x'}, cenas: []} as unknown as PropsRV}
+    calculateMetadata={({props}) => ({durationInFrames: Math.max(30, Math.round(Math.max(...props.cenas.map((c) => c.fim), 1) * 30))})}
   />
   <Composition
     id="StoryAB"
