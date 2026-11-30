@@ -76,3 +76,4 @@ Os agentes leem este arquivo antes de criar.
 - 28/11/2026: Espaçar os stories: não colocar todos no mesmo dia (ex.: hoje, amanhã, amanhã à noite, depois de amanhã).
 - 30/11/2026: sem 🌿 nas legendas; hashtags padrão #explorer #apometria #apometriabrasil #paulorodriguesapometria; nunca "Se quiser compartilhar, responda este story"; não escrever "hoje" nos stories.
 - 30/11/2026: a responsável mandou TIRAR #explorer da Apometria; hashtags: #apometria #apometriabrasil #paulorodriguesapometria #protecaoespiritual #limpezaenergetica.
+- 30/11/2026: stories derivados de um post saem de 6 em 6 horas (pulando a madrugada).
