@@ -4,7 +4,7 @@ import {AbsoluteFill, Img, staticFile, useCurrentFrame, continueRender, delayRen
 // Stories 9:16 no estilo do feed @apometria_brasil. Deixa o meio livre (y ~1000–1400)
 // para a figurinha do Instagram (enquete, quiz, caixinha) ou mostra a prévia do post.
 // Zonas do Instagram: 250 px livres no topo e 420 px embaixo.
-export type StoryItem = {imagem: string; rotulo: string; titulo: string; texto?: string; previa?: string; dica?: string};
+export type StoryItem = {imagem: string; rotulo: string; titulo: string; texto?: string; previa?: string; previa_borrada?: boolean; opcoes?: string[]; dica?: string};
 export type PropsStoryAB = {pasta: string; fontes: {titulo: string; texto: string; texto_forte: string}; assinatura: {nome: string; cargo?: string; foto: string}; stories: StoryItem[]};
 
 const useFontes = (pasta: string, f: PropsStoryAB['fontes']) => {
@@ -47,10 +47,21 @@ export const StoryAB: React.FC<PropsStoryAB> = ({pasta, fontes, assinatura, stor
       </div>
       {s.previa && (
         <div style={{position: 'absolute', left: 340, top: 790, width: 400, height: 500, transform: 'rotate(-3deg)', borderRadius: 22, overflow: 'hidden', boxShadow: '0 24px 60px rgba(0,0,0,0.55)', border: '4px solid rgba(255,255,255,0.9)'}}>
-          <Img src={arq(s.previa)} style={{width: '100%', height: '100%', objectFit: 'cover'}} />
+          <Img src={arq(s.previa)} style={{width: '100%', height: '100%', objectFit: 'cover', filter: s.previa_borrada ? 'blur(18px) brightness(0.9)' : undefined, transform: s.previa_borrada ? 'scale(1.15)' : undefined}} />
+          {s.previa_borrada && <div style={{position: 'absolute', inset: 0, display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: 'ST-texto', fontWeight: 600, fontSize: 40, color: '#FFFFFF', textShadow: '0 2px 14px rgba(0,0,0,0.6)', textAlign: 'center', padding: 30}}>Em breve</div>}
         </div>
       )}
-      {s.dica && <div style={{position: 'absolute', left: 0, width: 1080, top: s.previa ? 1320 : 1230, display: 'flex', justifyContent: 'center'}}><div style={{background: 'rgba(1,160,160,0.9)', borderRadius: 40, padding: '18px 36px', maxWidth: 860, textAlign: 'center', fontFamily: 'ST-texto', fontWeight: 600, fontSize: 34, lineHeight: 1.3, color: '#FFFFFF'}}>{s.dica}</div></div>}
+      {s.opcoes && (
+        <div style={{position: 'absolute', left: 110, right: 110, top: 820, display: 'flex', flexDirection: 'column', gap: 22}}>
+          {s.opcoes.map((o, k) => (
+            <div key={k} style={{display: 'flex', alignItems: 'center', gap: 22, background: 'rgba(255,255,255,0.92)', borderRadius: 26, padding: '22px 30px', boxShadow: '0 10px 30px rgba(0,0,0,0.25)'}}>
+              <div style={{width: 58, height: 58, borderRadius: '50%', background: '#0A7C86', color: '#FFFFFF', display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: 'ST-texto', fontWeight: 600, fontSize: 32, flexShrink: 0}}>{String.fromCharCode(65 + k)}</div>
+              <div style={{fontFamily: 'ST-texto', fontWeight: 600, fontSize: 38, color: '#0C2430'}}>{o}</div>
+            </div>
+          ))}
+        </div>
+      )}
+      {s.dica && <div style={{position: 'absolute', left: 0, width: 1080, top: s.previa ? 1320 : s.opcoes ? 820 + s.opcoes.length * 124 + 30 : 1230, display: 'flex', justifyContent: 'center'}}><div style={{background: 'rgba(1,160,160,0.9)', borderRadius: 40, padding: '18px 36px', maxWidth: 860, textAlign: 'center', fontFamily: 'ST-texto', fontWeight: 600, fontSize: 34, lineHeight: 1.3, color: '#FFFFFF'}}>{s.dica}</div></div>}
       <div style={{position: 'absolute', left: 70, bottom: 425, display: 'flex', alignItems: 'center', gap: 16}}>
         <Img src={arq(assinatura.foto)} style={{width: 64, height: 64, borderRadius: '50%', objectFit: 'cover', border: '3px solid rgba(255,255,255,0.9)'}} />
         <div style={{color: '#FFFFFF'}}>
