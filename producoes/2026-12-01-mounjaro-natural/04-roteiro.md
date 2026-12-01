@@ -11,7 +11,7 @@ Estilo verde · 7 lâminas · fotos Pexels + 2 imagens ImagineArt (lâminas 5 e 
 7. **Quer emagrecer? *Começa pela consulta*** | Cápsula milagrosa sai cara e não resolve. Médico ou nutricionista te mostram o caminho certo. | botão: Manda pra quem tá pensando em comprar
 
 ## Legenda
-"Mounjaro natural" por R$ 49,90? Calma lá. 👀
+"Mounjaro natural" em cápsula? Calma lá. 👀
 
 A planta por trás do apelido é a bérberis, que tem uma substância chamada berberina. Ela tem estudos sérios, sim: baixa um pouco a glicose e o colesterol. Mas, somando as pesquisas, a perda de peso média não chegou a 1 kg. Bem longe do que o remédio faz.
 
@@ -23,7 +23,6 @@ Conteúdo informativo. Não substitui consulta.
 
 #explorer #emagrecimento #saudenatural #fitoterapia #bemestar
 
-> Obs.: "R$ 49,90" é um exemplo de preço de anúncio, não de um produto real. Se preferir, troque por: "'Mounjaro natural' em cápsula? Calma lá. 👀"
 
 ## Checagem de cada afirmação
 | Afirmação | Fonte | Situação |
