@@ -16,12 +16,13 @@ Imagens: padrão de referência dos implantes (Gemini/Grok), mesma pessoa ao lon
 | Data | Dia | Formato | Tema |
 |---|---|---|---|
 | 04/12 | sex | Carrossel 1 | Energias deletérias no lar: como a casa contamina quem mora nela |
-| 07/12 | seg | Vídeo Paulo 1 | Por que fazer Apometria pelo menos uma vez na vida (já pronto) |
-| 10/12 | qui | Post 1 | Limpeza energética: o que você absorve das pessoas e dos lugares |
+| 03/12 | qui | Vídeo Paulo | Mediunidade (19h, já pronto) |
+| 07/12 | seg | Post 1 | Limpeza energética: o que você absorve das pessoas e dos lugares |
+| 10/12 | qui | Vídeo Paulo | Por que fazer Apometria pelo menos uma vez na vida (19h, já pronto) |
 | 12/12 | sáb | Post 2 | 12/12: o balanço energético do ano (o que ainda está pendurado) |
 | 14/12 | seg | Carrossel 2 | Ciclos repetitivos: padrões familiares e inconscientes |
 | 17/12 | qui | Post 3 | O cansaço das festas: encontros, abraços e cargas que não são suas |
-| 19/12 | sáb | Vídeo Paulo 2 | Mediunidade (já pronto) |
+| 19/12 | sáb | Post 4 | Cordões energéticos com quem já saiu da sua vida |
 | 21/12 | seg | Post 5 | Solstício de verão: o dia mais longo de luz do ano |
 | **24/12** | qui | **Natal (véspera)** | A luz que nasce dentro de casa |
 | **25/12** | sex | **Natal** | Gratidão aos consulentes e a energia do recomeço |
@@ -31,7 +32,7 @@ Imagens: padrão de referência dos implantes (Gemini/Grok), mesma pessoa ao lon
 | 04/01 | seg | Post 6 | Objetos guardam memória energética |
 | 07/01 | qui | Carrossel 4 | Obsessão espiritual: como um espírito se aproxima e se mantém |
 | 10/01 | dom | Post 7 | Dorme mal em casa e bem fora dela? |
-| 13/01 | qua | Post 4 | Cordões energéticos com quem já saiu da sua vida |
+| 13/01 | qua | reserva | (livre) |
 | 16/01 | sáb | Post 8 | A vibração também protege |
 | 19/01 | ter | Carrossel 5 | Os corpos sutis: o que a Apometria trata além do corpo físico |
 | 22/01 | sex | Post 9 | Quem sente tudo: a sensibilidade que absorve o ambiente |
@@ -97,10 +98,10 @@ Stories de apoio: 1 de curiosidade na véspera de cada carrossel + 3 depois, esp
 
 | # | Data | Título na arte | Ideia da legenda |
 |---|---|---|---|
-| 1 | 10/12 | **Você não volta para casa só com o que comprou.** | Ambientes cheios, pessoas tensas, hospitais, velórios, transporte lotado: o campo absorve o que encontra. Sinais de excesso (cansaço súbito, dor de cabeça, irritação). A limpeza energética retira essa carga antes que ela se fixe. |
+| 1 | 07/12 | **Você não volta para casa só com o que comprou.** | Ambientes cheios, pessoas tensas, hospitais, velórios, transporte lotado: o campo absorve o que encontra. Sinais de excesso (cansaço súbito, dor de cabeça, irritação). A limpeza energética retira essa carga antes que ela se fixe. |
 | 2 | 12/12 | **12/12. O que ainda está pendurado do seu ano?** | Data simbólica para fazer o balanço: o que se resolveu, o que ficou em aberto, quem você ainda carrega. Convite à reflexão, sem misticismo exagerado (apresentar como data simbólica, não como "portal" garantido). |
 | 3 | 17/12 | **Abraçou todo mundo. Voltou sem energia.** | Festas e confraternizações misturam campos: alegria, mas também mágoa guardada, inveja, álcool. Por que algumas pessoas saem esgotadas dos encontros de fim de ano. |
-| 4 | 13/01 | **Acabou. Mas o cordão continua lá.** | Ex, amizade rompida, emprego que terminou: o vínculo energético pode continuar ativo e drenando. Pensamento recorrente e saudade que pesa são sinais. A Apometria corta cordões sem cortar o afeto. |
+| 4 | 19/12 | **Acabou. Mas o cordão continua lá.** | Ex, amizade rompida, emprego que terminou: o vínculo energético pode continuar ativo e drenando. Pensamento recorrente e saudade que pesa são sinais. A Apometria corta cordões sem cortar o afeto. |
 | 5 | 21/12 | **O dia mais longo de luz do ano.** | Solstício de verão no hemisfério sul (21/12, 17h50 de Brasília). Momento de máxima luz, tradicionalmente usado para renovação e gratidão: um convite a deixar a luz entrar também por dentro. |
 | 6 | 04/01 | **Objetos também guardam memória.** | Presentes de quem fez mal, pertences de quem partiu, objetos de épocas difíceis: podem manter a energia daquele momento ativa na casa. Não é sobre jogar tudo fora, é sobre perceber o que ainda pesa. |
 | 7 | 10/01 | **Dorme mal em casa e bem fora dela?** | Um dos sinais mais claros de lar carregado. Outros: um cômodo que ninguém gosta de ficar, brigas sempre no mesmo lugar, plantas que não vingam. |
