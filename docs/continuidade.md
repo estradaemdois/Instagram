@@ -120,3 +120,27 @@ Radar (tendências) · Sonda (dores/objeções) · Mestre (apometria/base do Pau
 - 30/11 15h52: stories de curiosidade da inveja — enquete (sem foto, para figurinha de enquete real; modo 'Eu posto pelo celular') 30/11 19h · be446fae…; prévia com fundo borrado 30/11 20h30 · 64fe00f5…
 - 30/11 16h: carrossel da inveja REENVIADO com lâmina 5 da mesma mulher e hashtags novas — 01/12 19h · pedido 2bea245c-7ce2-4287-b6b8-7f9f54908fb2. CANCELAR o anterior 0dadb671…
 - 30/11 16h10: 4 stories da inveja (v3) de 6 em 6 horas, sem madrugada — 01/12 13h (e21ef64c…), 01/12 19h05 (caaf2fc2…), 02/12 07h (4a808969…), 02/12 13h (f992c4ad…). Apagar os pedidos de stories antigos da inveja se houver.
+- 01/12: 22 prints de depoimento (só o print), de 3 em 3 dias às 12h, de 03/12/2026 a 04/02/2027:
+  - 04-raquel1 2026-12-03 "pedido_id":"67393378-5983-4b0c-bd22-7fff84a440c7"
+  - 03-sandra1 2026-12-06 "pedido_id":"f889243b-5dd9-459f-8f9f-b720298a3b53"
+  - 05-cibele 2026-12-09 "pedido_id":"d5db1198-9f0e-4e28-95ec-482f70add008"
+  - 06-ana 2026-12-12 "pedido_id":"e226bdcd-93b2-45f8-a5f2-7f7830c08582"
+  - 07-cristina 2026-12-15 "pedido_id":"d140f71f-7391-45c6-887a-5e08f096632c"
+  - 08-daniel 2026-12-18 "pedido_id":"5e4edc6a-1bd5-445c-8f71-e107513d8c68"
+  - 09-eliaspaz 2026-12-21 "pedido_id":"58207fc4-8732-4ea1-a4e2-b72c400b564d"
+  - 10-elisandra 2026-12-24 "pedido_id":"61ddf71b-435e-467e-82aa-18f384963b16"
+  - 12-felipe 2026-12-27 "pedido_id":"df5bf42f-1b47-42b9-bace-04ad504a0479"
+  - 11-emilia 2026-12-30 "pedido_id":"5c1f7e52-35a3-438c-b607-e5a513f58684"
+  - 13-graciele 2027-01-02 "pedido_id":"3044f996-f429-41bb-892e-8f6e0dc338a2"
+  - 14-heloisa 2027-01-05 "pedido_id":"75b742a3-d1f8-440b-907e-71881d1996a4"
+  - 02-maria-equipe 2027-01-08 "pedido_id":"385c011c-6b68-445b-9810-8f12023959c6"
+  - 15-isabel 2027-01-11 "pedido_id":"c902aa27-6592-4f76-a2c8-1a573d5d51d3"
+  - 17-mariaf 2027-01-14 "pedido_id":"5620082b-fc8e-4632-a0d1-eca29f0ba132"
+  - 18-nelia 2027-01-17 "pedido_id":"d5c4ee26-e4a5-4634-b24b-67762fc8de44"
+  - 20-raquel2 2027-01-20 "pedido_id":"320c1a29-9f68-4fd9-9738-7645939a76cc"
+  - 21-ridel 2027-01-23 "pedido_id":"dfca2a80-6274-4d84-9624-cdc6d152f487"
+  - 22-sandra2 2027-01-26 "pedido_id":"3416f20c-07fc-4b34-a077-aa605606ef89"
+  - 23-vinicius 2027-01-29 "pedido_id":"ea7fc69f-5b41-4bbb-9772-cf186c756274"
+  - 19-nervosa 2027-02-01 "pedido_id":"22e120bf-daba-44e7-8bd6-732cfee39e2c"
+  - 16-mariaduas 2027-02-04 "pedido_id":"463f5d96-4a35-4e0b-8f6c-7c12c6fd77e6"
+  EXCLUIR stories de depoimento antigos (com comentário) que ainda estiverem no estúdio.
