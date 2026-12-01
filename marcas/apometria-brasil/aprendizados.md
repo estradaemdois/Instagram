@@ -78,3 +78,4 @@ Os agentes leem este arquivo antes de criar.
 - 30/11/2026: a responsável mandou TIRAR #explorer da Apometria; hashtags: #apometria #apometriabrasil #paulorodriguesapometria #protecaoespiritual #limpezaenergetica.
 - 30/11/2026: stories derivados de um post saem de 6 em 6 horas (pulando a madrugada).
 - 01/12/2026: comentários dos depoimentos: frase CURTA, só agradecendo ou dizendo algo bom (estilo dela: 'O resultado mais bonito é aquele percebido por quem viveu o processo'), em caixinha branca EM CIMA do print, num story só. Nada de 'muita gente pergunta'/objeções.
+- 01/12/2026: depoimentos vão SÓ com o print (sem frase e sem story de comentário).
