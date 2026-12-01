@@ -144,3 +144,4 @@ Radar (tendências) · Sonda (dores/objeções) · Mestre (apometria/base do Pau
   - 19-nervosa 2027-02-01 "pedido_id":"22e120bf-daba-44e7-8bd6-732cfee39e2c"
   - 16-mariaduas 2027-02-04 "pedido_id":"463f5d96-4a35-4e0b-8f6c-7c12c6fd77e6"
   EXCLUIR stories de depoimento antigos (com comentário) que ainda estiverem no estúdio.
+- 01/12 19h08: carrossel da inveja reenviado (o 2bea245c foi cancelado sem querer) — 01/12 19h30 · b8678a01…; story 'Novo post' 01/12 19h35 · 100a37c3… (o de 19h05, caaf2fc2, fica sobrando).
