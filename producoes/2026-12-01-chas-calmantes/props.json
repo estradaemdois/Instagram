@@ -8,36 +8,36 @@
   "laminas": [
     {
       "imagem": "capa.jpg",
-      "titulo": "Qual chá *acalma de verdade?*",
-      "texto": "Passiflora, camomila ou mulungu: veja o que a ciência já sabe.",
-      "chamada": "Arraste para o lado →"
+      "titulo": "Chá pra acalmar: *qual funciona mesmo?*",
+      "texto": "Todo mundo tem uma tia que jura por um. A gente foi ver o que os estudos dizem.",
+      "chamada": "Arrasta pro lado →"
     },
     {
       "imagem": "passiflora2.jpg",
-      "titulo": "Passiflora: *a mais estudada*",
-      "texto": "Evidência forte: nove ensaios clínicos mostram ajuda na ansiedade leve e no sono."
+      "titulo": "Passiflora, *a flor do maracujá*",
+      "texto": "É a mais estudada. Com 200 pessoas antes de tirar o siso, acalmou quase igual ao remédio do dentista."
     },
     {
       "imagem": "camomila.jpg",
-      "titulo": "Camomila: *boa para o sono*",
-      "texto": "Evidência moderada: melhora o sono em estudos. Para ansiedade, o efeito é menor."
+      "titulo": "Camomila *ajuda no sono*",
+      "texto": "Nos estudos, o sono fica de melhor qualidade. Pra ansiedade, ainda não mostrou diferença clara."
     },
     {
-      "imagem": "mulungu.jpg",
-      "titulo": "Mulungu: *tradição brasileira*",
-      "texto": "Evidência fraca: usado há gerações como calmante, mas quase sem estudos em pessoas."
+      "imagem": "ia-mulungu-flor.jpg",
+      "titulo": "Mulungu: *resultado dividido*",
+      "texto": "Um estudo com 30 pessoas viu efeito calmante. Outro, com 200, não viu. Falta pesquisa."
     },
     {
       "imagem": "cuidado2.jpg",
-      "titulo": "Natural *também pede cuidado*",
-      "texto": "Podem somar sono com calmantes e álcool. Grávidas e quem usa remédio: fale com o médico.",
+      "titulo": "Natural, *mas não é água*",
+      "texto": "Soma efeito com remédio pra dormir e com álcool. Grávida, amamentando ou com remédio controlado? Pergunta pro médico antes.",
       "foco": "center 40%"
     },
     {
       "imagem": "sono.jpg",
-      "titulo": "O ritual *também ajuda*",
-      "texto": "Tela desligada, luz baixa e um chá morno avisam o corpo que é hora de descansar.",
-      "chamada": "Salve para hoje à noite"
+      "titulo": "O chá é só *parte do ritual*",
+      "texto": "Celular longe, luz baixa e a xícara quentinha na mão. O corpo entende o recado.",
+      "chamada": "E aí, qual é o seu chá? Conta aqui 👇"
     }
   ]
 }

@@ -1,31 +1,39 @@
-# Carrossel · "Mounjaro natural" (berberina) — pronto para aprovação
-Estilo verde · 7 lâminas · fotos Pexels · tema 1 da pauta de 01/12/2026
+# Carrossel · "Mounjaro natural" (berberina) — v2, revisado — pronto para aprovação
+Estilo verde · 7 lâminas · fotos Pexels + 2 imagens ImagineArt (lâminas 5 e 6)
+
+## Lâminas
+1. **Chamaram essa planta de *"Mounjaro natural"*** | Tá em todo Reels. A gente foi atrás dos estudos pra ver se é isso tudo. | botão: Arrasta pro lado →
+2. **Quem é *a tal berberina*** | Uma substância amarelinha de plantas como a bérberis. As medicinas chinesa e indiana usam há séculos.
+3. **De onde veio *o apelido*** | Nos estudos, ela baixou um pouco a glicose e o colesterol. Daí pra virar "Mounjaro" foi um pulo.
+4. **E o peso? *Menos de 1 kg*** | Somando os estudos, a perda média ficou abaixo de 1 kg. O Mounjaro age em hormônios do intestino. Ela, não.
+5. **"Suco de Mounjaro"? *Nenhum estudo*** | A Anvisa já proibiu produtos vendidos como "Mounjaro natural": um em 2025 e outros em 2026.
+6. **Natural *não é inofensivo*** | Pode dar diarreia ou prisão de ventre e mexer no efeito de outros remédios. Grávidas e bebês não devem usar.
+7. **Quer emagrecer? *Começa pela consulta*** | Cápsula milagrosa sai cara e não resolve. Médico ou nutricionista te mostram o caminho certo. | botão: Manda pra quem tá pensando em comprar
 
 ## Legenda
-Você já viu alguém chamar uma planta de "Mounjaro natural"? 🌿
+"Mounjaro natural" por R$ 49,90? Calma lá. 👀
 
-O apelido vem da berberina, substância de plantas como a bérberis. Em estudos, ela ajudou a baixar um pouco a glicose e o colesterol, mas não age como o remédio e a perda de peso foi pequena. Já os "sucos de Mounjaro" e as cápsulas que prometem 1 kg por dia não têm nenhuma prova.
+A planta por trás do apelido é a bérberis, que tem uma substância chamada berberina. Ela tem estudos sérios, sim: baixa um pouco a glicose e o colesterol. Mas, somando as pesquisas, a perda de peso média não chegou a 1 kg. Bem longe do que o remédio faz.
 
-Natural também tem efeito colateral e interage com remédios. Antes de qualquer suplemento, converse com um profissional de saúde.
+E o suco verde que promete "efeito Mounjaro"? Não existe nenhum estudo. A Anvisa já tirou do mercado produtos vendidos com esse nome.
 
-Conteúdo educativo, não substitui orientação médica.
+Antes de colocar dinheiro em cápsula, passa num médico ou nutricionista. Sério.
 
-Salve e mande para quem viu essa trend. 💚
+Conteúdo informativo. Não substitui consulta.
 
-#explorer #saudenatural #emagrecimento #fitoterapia #bemestar
+#explorer #emagrecimento #saudenatural #fitoterapia #bemestar
 
-## Fotos (Pexels, uso gratuito)
-1 berberis2 · https://www.pexels.com/photo/close-up-of-barberries-15204915/
-2 berberis · https://www.pexels.com/photo/red-berries-of-barberry-in-garden-5876243/
-3 glicose · https://www.pexels.com/photo/person-holding-a-glucose-meter-6941101/
-4 fita2 · https://www.pexels.com/photo/a-person-measuring-her-waist-with-a-tape-measure-8670203/
-5 suco2 · https://www.pexels.com/photo/celery-smoothie-in-jar-and-bottle-16963896/
-6 remedios · https://www.pexels.com/photo/flat-lay-photo-of-alternative-medicines-7615465/
-7 medico2 · https://www.pexels.com/photo/a-doctor-talking-to-a-patient-while-holding-a-tablet-4266936/
+> Obs.: "R$ 49,90" é um exemplo de preço de anúncio, não de um produto real. Se preferir, troque por: "'Mounjaro natural' em cápsula? Calma lá. 👀"
 
-## Checagem
-- Berberina: alcaloide de Berberis, Coptis e outras; uso tradicional nas medicinas chinesa e ayurvédica ✅
-- Redução modesta de glicose/colesterol em ensaios; perda de peso pequena ✅ (Doctoralia, Catraca Livre, Yahoo/TikTok Debunked)
-- Tirzepatida age em GLP-1/GIP (hormônios da saciedade); berberina não ✅
-- "Suco de Mounjaro" sem comprovação; produtos com promessa de 1 kg/dia tratados como golpe pela imprensa ✅ (Correio 24h, Tudo Gostoso, Folha Vitória)
-- Efeitos gastrointestinais e interações medicamentosas ✅
+## Checagem de cada afirmação
+| Afirmação | Fonte | Situação |
+|---|---|---|
+| Berberina vem de plantas como Berberis; uso tradicional chinês e ayurvédico | NCCIH (berberine/goldenseal) | ✅ |
+| Baixa glicose e colesterol | Meta-análises 2024 (50 estudos, 4.150 pessoas) e 2025 (Frontiers in Pharmacology) | ✅ |
+| Perda média < 1 kg | Meta-análises 2022 (−0,84 kg) e 2026 (−0,88 kg) | ✅ |
+| Mounjaro (tirzepatida) imita hormônios do intestino (GLP-1 e GIP); berberina não | Bula/mecanismo da tirzepatida | ✅ |
+| "Suco de Mounjaro" sem estudo | Imprensa e farmacêuticos (Tudo Gostoso, Doctronic); nenhum estudo encontrado | ✅ |
+| Anvisa proibiu "Mounjaro natural" da Seiva Real em 16/12/2025 e "Mounjaro Natumix"/"Ozempic Natural Natumix" (RE nº 2.693, 9/7/2026) | Correio 24h, Diário do Litoral, Agência Brasil | ✅ |
+| Efeitos: diarreia, prisão de ventre | Umbrella review (PubMed 36999891) | ✅ |
+| Interage com remédios (enzimas CYP do fígado; metformina, ciclosporina, entre outros) | MSD Manual; NCCIH | ✅ |
+| Grávidas, lactantes e bebês não devem usar (risco de icterícia/kernicterus no recém-nascido) | NCCIH | ✅ |

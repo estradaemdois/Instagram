@@ -1,13 +1,50 @@
 {
   "pasta": "producao/2026-12-01-mounjaro-natural",
-  "fontes": {"normal": "montserrat-500.woff2", "media": "montserrat-600.woff2", "forte": "montserrat-800.woff2"},
+  "fontes": {
+    "normal": "montserrat-500.woff2",
+    "media": "montserrat-600.woff2",
+    "forte": "montserrat-800.woff2"
+  },
   "laminas": [
-    {"imagem": "berberis2.jpg", "titulo": "A planta chamada de *“Mounjaro natural”*", "texto": "Viralizou nas redes. Mas o que a ciência diz da berberina?", "chamada": "Arraste para o lado →"},
-    {"imagem": "berberis.jpg", "titulo": "De onde vem *a berberina*", "texto": "Substância amarela de plantas como a bérberis, usada há séculos nas medicinas chinesa e indiana."},
-    {"imagem": "glicose.jpg", "titulo": "Por que *o apelido?*", "texto": "Em estudos, ela ajudou a baixar um pouco a glicose e o colesterol.", "foco": "center 40%"},
-    {"imagem": "fita2.jpg", "titulo": "Mas não é *Mounjaro*", "texto": "O remédio age nos hormônios da saciedade. A berberina não. Nos estudos, a perda de peso foi pequena.", "foco": "center 55%"},
-    {"imagem": "suco2.jpg", "titulo": "“Suco de Mounjaro” *não tem prova*", "texto": "Receitas caseiras e cápsulas que prometem 1 kg por dia são golpe."},
-    {"imagem": "remedios.jpg", "titulo": "Natural *também tem risco*", "texto": "Pode causar enjoo e diarreia e interagir com remédios de diabetes, pressão e outros."},
-    {"imagem": "medico2.jpg", "titulo": "Emagrecer com saúde *pede acompanhamento*", "texto": "Antes de qualquer suplemento, converse com um médico ou nutricionista.", "chamada": "Salve e mande para quem viu essa trend"}
+    {
+      "imagem": "berberis2.jpg",
+      "titulo": "Chamaram essa planta de *“Mounjaro natural”*",
+      "texto": "Tá em todo Reels. A gente foi atrás dos estudos pra ver se é isso tudo.",
+      "chamada": "Arrasta pro lado →"
+    },
+    {
+      "imagem": "berberis.jpg",
+      "titulo": "Quem é *a tal berberina*",
+      "texto": "Uma substância amarelinha de plantas como a bérberis. As medicinas chinesa e indiana usam há séculos."
+    },
+    {
+      "imagem": "glicose.jpg",
+      "titulo": "De onde veio *o apelido*",
+      "texto": "Nos estudos, ela baixou um pouco a glicose e o colesterol. Daí pra virar “Mounjaro” foi um pulo.",
+      "foco": "center 40%"
+    },
+    {
+      "imagem": "fita2.jpg",
+      "titulo": "E o peso? *Menos de 1 kg*",
+      "texto": "Somando os estudos, a perda média ficou abaixo de 1 kg. O Mounjaro age em hormônios do intestino. Ela, não.",
+      "foco": "center 55%"
+    },
+    {
+      "imagem": "ia-celular-suco.jpg",
+      "titulo": "“Suco de Mounjaro”? *Nenhum estudo*",
+      "texto": "A Anvisa já proibiu produtos vendidos como “Mounjaro natural”: um em 2025 e outros em 2026.",
+      "foco": "60% center"
+    },
+    {
+      "imagem": "ia-berberina-capsulas.jpg",
+      "titulo": "Natural *não é inofensivo*",
+      "texto": "Pode dar diarreia ou prisão de ventre e mexer no efeito de outros remédios. Grávidas e bebês não devem usar."
+    },
+    {
+      "imagem": "medico2.jpg",
+      "titulo": "Quer emagrecer? *Começa pela consulta*",
+      "texto": "Cápsula milagrosa sai cara e não resolve. Médico ou nutricionista te mostram o caminho certo.",
+      "chamada": "Manda pra quem tá pensando em comprar"
+    }
   ]
 }
