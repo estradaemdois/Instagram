@@ -1,0 +1,43 @@
+{
+  "pasta": "producao/2026-12-01-chas-calmantes",
+  "fontes": {
+    "normal": "montserrat-500.woff2",
+    "media": "montserrat-600.woff2",
+    "forte": "montserrat-800.woff2"
+  },
+  "laminas": [
+    {
+      "imagem": "capa.jpg",
+      "titulo": "Qual chá *acalma de verdade?*",
+      "texto": "Passiflora, camomila ou mulungu: veja o que a ciência já sabe.",
+      "chamada": "Arraste para o lado →"
+    },
+    {
+      "imagem": "passiflora2.jpg",
+      "titulo": "Passiflora: *a mais estudada*",
+      "texto": "Evidência forte: nove ensaios clínicos mostram ajuda na ansiedade leve e no sono."
+    },
+    {
+      "imagem": "camomila.jpg",
+      "titulo": "Camomila: *boa para o sono*",
+      "texto": "Evidência moderada: melhora o sono em estudos. Para ansiedade, o efeito é menor."
+    },
+    {
+      "imagem": "mulungu.jpg",
+      "titulo": "Mulungu: *tradição brasileira*",
+      "texto": "Evidência fraca: usado há gerações como calmante, mas quase sem estudos em pessoas."
+    },
+    {
+      "imagem": "cuidado2.jpg",
+      "titulo": "Natural *também pede cuidado*",
+      "texto": "Podem somar sono com calmantes e álcool. Grávidas e quem usa remédio: fale com o médico.",
+      "foco": "center 40%"
+    },
+    {
+      "imagem": "sono.jpg",
+      "titulo": "O ritual *também ajuda*",
+      "texto": "Tela desligada, luz baixa e um chá morno avisam o corpo que é hora de descansar.",
+      "chamada": "Salve para hoje à noite"
+    }
+  ]
+}
