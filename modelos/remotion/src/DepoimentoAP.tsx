@@ -4,7 +4,7 @@ import {AbsoluteFill, Img, staticFile, useCurrentFrame, continueRender, delayRen
 // Depoimento v2 (25/11/2026): assinatura "Paulo Rodrigues · Apometria" em destaque no topo,
 // etiqueta "Depoimento após a Apometria" (ou "Relato depois da Apometria"), print ORIGINAL do WhatsApp inteiro,
 // comentário num cartão separado do print e símbolo da Apometria Brasil no rodapé. Sem aviso de autorização.
-export type ItemAP = {print?: string; etiqueta: string; objecao?: string; comentario?: string; separado?: boolean; claro?: boolean};
+export type ItemAP = {print?: string; frase?: string; etiqueta: string; objecao?: string; comentario?: string; separado?: boolean; claro?: boolean};
 export type PropsAP = {pasta: string; fontes: {titulo: string; texto: string; texto_forte: string}; foto: string; simbolo: string; vinculo?: string; selo?: boolean; faixa?: boolean; itens: ItemAP[]};
 
 const useFontes = (pasta: string, f: PropsAP['fontes']) => {
@@ -26,7 +26,8 @@ export const DepoimentoAP: React.FC<PropsAP> = ({pasta, fontes, foto, simbolo, v
   const arq = (a: string) => staticFile(`${pasta}/${a}`);
   const cl = !!d.claro;
   const TX = cl ? '#0A2B2E' : '#FFFFFF', SUB = cl ? '#1C5F63' : MENTA, AC = cl ? '#0E8F8E' : TURQ;
-  const H = d.comentario && !d.separado ? 975 : 1040, W = Math.round(H * 0.466);
+  const H = d.frase ? 900 : d.comentario && !d.separado ? 975 : 1040, W = Math.round(H * 0.466);
+  const TOPO = (vinculo ? 505 : 440) + (d.frase ? 175 : 0);
   return (
     <AbsoluteFill style={{background: cl ? 'linear-gradient(180deg, #FFFFFF 0%, #FBFCFC 60%, #F1F6F5 100%)' : 'linear-gradient(175deg, #10414B 0%, #0A2A33 50%, #061820 100%)', color: TX}}>
       <AbsoluteFill style={{background: cl ? 'radial-gradient(ellipse at 50% 6%, rgba(1,194,193,0.08) 0%, rgba(255,255,255,0) 45%)' : 'radial-gradient(ellipse at 50% 8%, rgba(1,194,193,0.20) 0%, rgba(0,0,0,0) 45%)'}} />
@@ -69,7 +70,7 @@ export const DepoimentoAP: React.FC<PropsAP> = ({pasta, fontes, foto, simbolo, v
       </div>
 
       {/* Print original */}
-      {d.print && !d.separado && <div style={{position: 'absolute', top: vinculo ? 505 : 440, left: d.comentario && !d.separado ? 52 : (1080 - W) / 2, width: W, height: H, borderRadius: 28, overflow: 'hidden', border: cl ? '1px solid #D5E2E0' : '3px solid rgba(255,255,255,0.85)', boxShadow: cl ? '0 24px 60px rgba(20,70,74,0.20), 0 4px 14px rgba(20,70,74,0.10)' : '0 30px 70px rgba(0,0,0,0.6)'}}>
+      {d.print && !d.separado && <div style={{position: 'absolute', top: TOPO, left: d.comentario && !d.separado ? 52 : (1080 - W) / 2, width: W, height: H, borderRadius: 28, overflow: 'hidden', border: cl ? '1px solid #D5E2E0' : '3px solid rgba(255,255,255,0.85)', boxShadow: cl ? '0 24px 60px rgba(20,70,74,0.20), 0 4px 14px rgba(20,70,74,0.10)' : '0 30px 70px rgba(0,0,0,0.6)'}}>
         <Img src={arq(d.print)} style={{width: '100%', height: '100%', objectFit: 'contain', background: '#0B141A'}} />
       </div>}
 
@@ -93,9 +94,16 @@ export const DepoimentoAP: React.FC<PropsAP> = ({pasta, fontes, foto, simbolo, v
         </div>
       )}
 
+      {/* Frase curta em cima do print (estilo dos stories da responsável, 01/12/2026) */}
+      {d.frase && d.print && !d.separado && (
+        <div style={{position: 'absolute', top: (vinculo ? 505 : 440) + 2, left: 70, right: 70, display: 'flex', justifyContent: 'center'}}>
+          <div style={{background: '#FFFFFF', color: '#0A1A1C', borderRadius: 18, padding: '18px 30px', maxWidth: 900, textAlign: 'center', fontFamily: 'AP-texto', fontWeight: 600, fontSize: 40, lineHeight: 1.22, boxShadow: '0 12px 34px rgba(0,0,0,0.28)', textWrap: 'balance'} as React.CSSProperties}>{d.frase}</div>
+        </div>
+      )}
+
       {/* Rodapé: só o símbolo da Apometria Brasil, à direita */}
       {!vinculo && !selo && (
-        <div style={{position: 'absolute', top: (440 + H) + 34, right: 52, display: 'flex', alignItems: 'center', gap: 18}}>
+        <div style={{position: 'absolute', top: (TOPO + H) + 34, right: 52, display: 'flex', alignItems: 'center', gap: 18}}>
           <div style={{width: 160, height: 1, background: cl ? 'linear-gradient(90deg, rgba(20,70,74,0), rgba(20,70,74,0.3))' : 'linear-gradient(90deg, rgba(202,233,225,0), rgba(202,233,225,0.4))'}} />
           <Img src={arq(cl ? 'simbolo-petroleo.png' : simbolo)} style={{width: 64, height: 64, opacity: cl ? 0.8 : 0.92}} />
         </div>
