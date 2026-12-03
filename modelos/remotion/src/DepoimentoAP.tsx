@@ -43,9 +43,9 @@ export const DepoimentoAP: React.FC<PropsAP> = ({marca, pasta, fontes, foto, sim
       {/* Cabeçalho da marca Apometria Brasil (avaliações do Google) */}
       {marca && (
         <div style={{position: 'absolute', top: 200, left: 0, right: 0, display: 'flex', justifyContent: 'center', alignItems: 'center', gap: 26}}>
-          <Img src={arq('simbolo-petroleo.png')} style={{width: 116, height: 116}} />
+          <Img src={arq('simbolo-turquesa.png')} style={{width: 116, height: 116}} />
           <div style={{fontFamily: 'AP-titulo', fontWeight: 500, fontSize: 92, lineHeight: 1, letterSpacing: '0.01em',
-            background: 'linear-gradient(90deg, #14464A 0%, #1C5F63 45%, #0E9E9D 100%)', WebkitBackgroundClip: 'text', backgroundClip: 'text', color: 'transparent'}}>Apometria Brasil</div>
+            background: 'linear-gradient(90deg, #0C7C83 0%, #0E8F8E 60%, #11A3A2 100%)', WebkitBackgroundClip: 'text', backgroundClip: 'text', color: 'transparent'}}>Apometria Brasil</div>
         </div>
       )}
       {/* Assinatura em destaque */}
