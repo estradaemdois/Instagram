@@ -146,3 +146,4 @@ Radar (tendências) · Sonda (dores/objeções) · Mestre (apometria/base do Pau
   EXCLUIR stories de depoimento antigos (com comentário) que ainda estiverem no estúdio.
 - 01/12 19h08: carrossel da inveja reenviado (o 2bea245c foi cancelado sem querer) — 01/12 19h30 · b8678a01…; story 'Novo post' 01/12 19h35 · 100a37c3… (o de 19h05, caaf2fc2, fica sobrando).
 - 01/12 19h16: inveja reenviada em QUALIDADE ORIGINAL (vídeos puxados por link do GitHub, sem comprimir) — 01/12 19h30 · 055ad817…; cancelar b8678a01… (comprimido).
+- 03/12/2026: carrossel 'energias deletérias no lar' DESCARTADO pela responsável; no lugar entra 'padrões repetitivos' (producoes/2026-12-apometria-padroes-repetitivos).
