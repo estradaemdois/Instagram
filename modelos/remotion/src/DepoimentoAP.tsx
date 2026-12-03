@@ -4,7 +4,7 @@ import {AbsoluteFill, Img, staticFile, useCurrentFrame, continueRender, delayRen
 // Depoimento v2 (25/11/2026): assinatura "Paulo Rodrigues · Apometria" em destaque no topo,
 // etiqueta "Depoimento após a Apometria" (ou "Relato depois da Apometria"), print ORIGINAL do WhatsApp inteiro,
 // comentário num cartão separado do print e símbolo da Apometria Brasil no rodapé. Sem aviso de autorização.
-export type ItemAP = {print?: string; frase?: string; etiqueta: string; objecao?: string; comentario?: string; separado?: boolean; claro?: boolean};
+export type ItemAP = {print?: string; frase?: string; etiqueta: string; logo_etiqueta?: string; objecao?: string; comentario?: string; separado?: boolean; claro?: boolean};
 export type PropsAP = {pasta: string; fontes: {titulo: string; texto: string; texto_forte: string}; foto: string; simbolo: string; vinculo?: string; selo?: boolean; faixa?: boolean; itens: ItemAP[]};
 
 const useFontes = (pasta: string, f: PropsAP['fontes']) => {
@@ -65,7 +65,7 @@ export const DepoimentoAP: React.FC<PropsAP> = ({pasta, fontes, foto, simbolo, v
       {/* Etiqueta */}
       <div style={{position: 'absolute', top: vinculo ? 446 : 372, left: 0, right: 0, display: 'flex', justifyContent: 'center', alignItems: 'center', gap: 22}}>
         <div style={{width: 90, height: 1.5, background: `linear-gradient(90deg, rgba(1,194,193,0), ${AC})`}} />
-        <div style={{fontFamily: 'AP-texto', fontWeight: 600, fontSize: 24, letterSpacing: '0.28em', color: AC}}>{d.etiqueta.toUpperCase()}</div>
+        <div style={{display: 'flex', alignItems: 'center', gap: 14}}><div style={{fontFamily: 'AP-texto', fontWeight: 600, fontSize: 24, letterSpacing: '0.28em', color: AC}}>{d.etiqueta.toUpperCase()}</div>{d.logo_etiqueta && <Img src={arq(d.logo_etiqueta)} style={{height: 34, marginTop: 6}} />}</div>
         <div style={{width: 90, height: 1.5, background: `linear-gradient(90deg, ${AC}, rgba(1,194,193,0))`}} />
       </div>
 
