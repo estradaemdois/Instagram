@@ -18,3 +18,11 @@ Substitui o carrossel "energias do lar" (descartado pela responsável em 03/12).
 
 ## Imagens (Gemini) — uma história, mesma família
 Família: avó, mãe e filha com o mesmo traço (cabelo escuro, olhos parecidos), mesma casa antiga de família.
+
+## AJUSTE DA RESPONSÁVEL (03/12): o foco é ANCESTRALIDADE, não acontecimentos do dia a dia
+1. Capa — "Algumas dores não começaram em você."
+2. O que se herda — Além dos traços físicos, a família transmite memórias emocionais e energéticas: medos, mágoas, culpas e acordos que ficaram sem resolver.
+3. Como aparece — O mesmo medo da avó, a escassez que atravessa gerações, mulheres da família que sofrem pelo mesmo motivo, dores que surgem na mesma idade.
+4. Acordos e lealdades — Votos e promessas feitos por antepassados (de sofrimento, de pobreza, de não ser feliz no amor) continuam vibrando na linhagem; repetir vira uma forma de pertencer.
+5. Antepassados que não seguiram — Familiares que desencarnaram presos a mágoas, à casa ou à família podem continuar ligados aos descendentes e reforçar esses padrões.
+6. Como a Apometria atua — Localiza a origem na linhagem, trata os vínculos com os antepassados, encaminha os que ainda estão presos e libera a pessoa para viver a própria história, honrando quem veio antes.
