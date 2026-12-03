@@ -5,7 +5,7 @@ import {AbsoluteFill, Img, staticFile, useCurrentFrame, continueRender, delayRen
 // etiqueta "Depoimento após a Apometria" (ou "Relato depois da Apometria"), print ORIGINAL do WhatsApp inteiro,
 // comentário num cartão separado do print e símbolo da Apometria Brasil no rodapé. Sem aviso de autorização.
 export type ItemAP = {print?: string; frase?: string; etiqueta: string; logo_etiqueta?: string; objecao?: string; comentario?: string; separado?: boolean; claro?: boolean};
-export type PropsAP = {pasta: string; fontes: {titulo: string; texto: string; texto_forte: string}; foto: string; simbolo: string; vinculo?: string; selo?: boolean; faixa?: boolean; itens: ItemAP[]};
+export type PropsAP = {marca?: boolean; pasta: string; fontes: {titulo: string; texto: string; texto_forte: string}; foto: string; simbolo: string; vinculo?: string; selo?: boolean; faixa?: boolean; itens: ItemAP[]};
 
 const useFontes = (pasta: string, f: PropsAP['fontes']) => {
   const [h] = useState(() => delayRender('fontes AP'));
@@ -20,7 +20,7 @@ const useFontes = (pasta: string, f: PropsAP['fontes']) => {
 
 const TURQ = '#01C2C1', MENTA = '#CAE9E1';
 
-export const DepoimentoAP: React.FC<PropsAP> = ({pasta, fontes, foto, simbolo, vinculo, selo, faixa, itens}) => {
+export const DepoimentoAP: React.FC<PropsAP> = ({marca, pasta, fontes, foto, simbolo, vinculo, selo, faixa, itens}) => {
   useFontes(pasta, fontes);
   const d = itens[useCurrentFrame()];
   const arq = (a: string) => staticFile(`${pasta}/${a}`);
@@ -40,8 +40,16 @@ export const DepoimentoAP: React.FC<PropsAP> = ({pasta, fontes, foto, simbolo, v
           <div style={{position: 'absolute', inset: 0, background: 'radial-gradient(circle at 15% 0%, rgba(255,255,255,0.18) 0%, rgba(255,255,255,0) 50%)'}} />
         </div>
       )}
+      {/* Cabeçalho da marca Apometria Brasil (avaliações do Google) */}
+      {marca && (
+        <div style={{position: 'absolute', top: 200, left: 0, right: 0, display: 'flex', justifyContent: 'center', alignItems: 'center', gap: 26}}>
+          <Img src={arq('simbolo-petroleo.png')} style={{width: 116, height: 116}} />
+          <div style={{fontFamily: 'AP-titulo', fontWeight: 500, fontSize: 92, lineHeight: 1, letterSpacing: '0.01em',
+            background: 'linear-gradient(90deg, #14464A 0%, #1C5F63 45%, #0E9E9D 100%)', WebkitBackgroundClip: 'text', backgroundClip: 'text', color: 'transparent'}}>Apometria Brasil</div>
+        </div>
+      )}
       {/* Assinatura em destaque */}
-      <div style={{position: 'absolute', top: 205, left: 0, right: 0, display: 'flex', justifyContent: 'center', alignItems: 'center', gap: 28}}>
+      {!marca && <div style={{position: 'absolute', top: 205, left: 0, right: 0, display: 'flex', justifyContent: 'center', alignItems: 'center', gap: 28}}>
         <div style={{width: 112, height: 112, borderRadius: '50%', padding: 4, background: `linear-gradient(140deg, ${TURQ}, ${MENTA})`}}>
           <Img src={arq(foto)} style={{width: '100%', height: '100%', borderRadius: '50%', objectFit: 'cover', border: cl ? '3px solid #FFFFFF' : '3px solid #0A2A33'}} />
         </div>
@@ -50,7 +58,7 @@ export const DepoimentoAP: React.FC<PropsAP> = ({pasta, fontes, foto, simbolo, v
           <div style={{fontFamily: 'AP-titulo', fontWeight: 500, fontSize: 104, lineHeight: 0.95, letterSpacing: '0.02em',
             background: cl ? 'linear-gradient(90deg, #14464A 0%, #1C5F63 45%, #0E9E9D 100%)' : `linear-gradient(90deg, #FFFFFF 0%, ${MENTA} 45%, ${TURQ} 100%)`, WebkitBackgroundClip: 'text', backgroundClip: 'text', color: 'transparent'}}>Apometria</div>
         </div>
-      </div>
+      </div>}
 
       {/* Vínculo com o Instituto */}
       {vinculo && (
