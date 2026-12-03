@@ -1,0 +1,47 @@
+{
+  "pasta": "producao/2026-12-02-banho-de-ervas",
+  "fontes": {
+    "normal": "montserrat-500.woff2",
+    "media": "montserrat-600.woff2",
+    "forte": "montserrat-800.woff2"
+  },
+  "laminas": [
+    {
+      "imagem": "capa.jpg",
+      "titulo": "Por que todo mundo *já tomou banho de ervas?*",
+      "texto": "Da benzedeira ao Japão, esse ritual atravessa culturas. E tem até ciência no meio.",
+      "chamada": "Arrasta pro lado →"
+    },
+    {
+      "imagem": "alecrim.jpg",
+      "titulo": "Um ritual *de muitos povos*",
+      "texto": "Tá nas tradições indígenas, afro-brasileiras e das benzedeiras. No Japão, tem banho de yuzu no inverno."
+    },
+    {
+      "imagem": "banho2.jpg",
+      "titulo": "O que a ciência *já viu*",
+      "texto": "Um banho morno uma a duas horas antes de deitar ajuda a pegar no sono mais rápido."
+    },
+    {
+      "imagem": "lavanda.jpg",
+      "titulo": "O cheiro *mexe com a mente*",
+      "texto": "Em estudos com lavanda, só sentir o aroma já diminuiu a ansiedade. O efeito é moderado."
+    },
+    {
+      "imagem": "capa2.jpg",
+      "titulo": "E a parte *energética?*",
+      "texto": "Pras terapias energéticas, o banho de ervas tira o peso do dia e renova a energia. Isso quem ensina é a tradição."
+    },
+    {
+      "imagem": "petalas.jpg",
+      "titulo": "Arruda *e sol não combinam*",
+      "texto": "A arruda tem substâncias que queimam a pele no sol. Depois do banho, enxágue bem e fuja do sol."
+    },
+    {
+      "imagem": "lavanda2.jpg",
+      "titulo": "Seu banho, *seu momento*",
+      "texto": "Água morna, a erva que você gosta e uns minutos sem pressa. Já é um jeito de se cuidar.",
+      "chamada": "Qual erva não falta no seu banho? 👇"
+    }
+  ]
+}
