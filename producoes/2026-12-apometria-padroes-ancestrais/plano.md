@@ -26,3 +26,6 @@ Família: avó, mãe e filha com o mesmo traço (cabelo escuro, olhos parecidos)
 4. Acordos e lealdades — Votos e promessas feitos por antepassados (de sofrimento, de pobreza, de não ser feliz no amor) continuam vibrando na linhagem; repetir vira uma forma de pertencer.
 5. Antepassados que não seguiram — Familiares que desencarnaram presos a mágoas, à casa ou à família podem continuar ligados aos descendentes e reforçar esses padrões.
 6. Como a Apometria atua — Localiza a origem na linhagem, trata os vínculos com os antepassados, encaminha os que ainda estão presos e libera a pessoa para viver a própria história, honrando quem veio antes.
+
+## Comandos Gemini (03/12) — conversa nova, gerar na ordem: lâmina 2 primeiro (define a mulher), depois as outras
+(ver resposta no chat de 03/12; mesma mulher: brasileira ~40 anos, cabelo castanho-escuro ondulado na altura dos ombros, olhos castanhos, blusa de linho bege)
