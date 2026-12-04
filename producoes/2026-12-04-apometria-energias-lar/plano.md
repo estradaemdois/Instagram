@@ -29,3 +29,11 @@ Vertical 9:16, photorealistic cinematic video, 8 seconds, one continuous slow ca
 
 ### Lâmina 6 em VÍDEO v3 (30/11): energia sutil, sem efeito mágico
 Vertical 9:16, photorealistic cinematic video, 8 seconds, one slow continuous camera movement through an empty, ordinary living room and hallway, no people. At the start the house feels energetically heavy: the air is slightly dull and greyish, a very subtle dark grey-violet density hangs low in the room and near the corners, barely visible, like a thin veil over everything; the colours are faded, the light is dim and cold, curtains closed. Gradually and naturally, soft daylight starts to enter through the window, the curtains move gently, and the subtle dark density slowly thins and fades away on its own, almost imperceptibly, as the room becomes lighter. The colours come back, the walls look clean, the plants look alive, and the air feels clear and light, with soft warm natural light filling the house. Realistic, documentary-like, subtle and calm, the change is felt more than seen. No sparks, no glowing particles, no light beams, no magic effects, no people, no smoke, no text.
+
+## RETOMADA 04/12 — versão SIMPLES (mais fotos, vídeos só com zoom lento feito por mim)
+Base: imagem aprovada do casal brigando (gemini/img-casal-cozinha.jpg). 5 lâminas:
+1. Capa — imagem do casal brigando com zoom lento (vídeo feito no Remotion) · "A casa também adoece. / E contamina quem mora nela."
+2. Cozinha vazia carregada · "Todo lar guarda o que é vivido nele"
+3. Marido chegando em casa · "Chegar em casa e se sentir pior"
+4. Mulher acordada à noite no quarto · "Os sinais aparecem no dia a dia" (sono pesado, irritação, brigas no mesmo cômodo, crianças e animais agitados)
+5. Cozinha limpa, casal tranquilo tomando café (zoom lento) · "Identificar, limpar e harmonizar"
